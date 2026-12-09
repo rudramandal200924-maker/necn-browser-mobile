@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#11111b">
+
+    <!-- Top Address Bar + Search Engine + Country VPN -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#181825"
+        android:padding="6dp">
+
+        <Spinner
+            android:id="@+id/engineSpinner"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:background="#252536"
+            android:paddingHorizontal="6dp" />
+
+        <EditText
+            android:id="@+id/urlBar"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="6dp"
+            android:background="#1e1e2e"
+            android:hint="Search or enter website URL..."
+            android:textColor="#ffffff"
+            android:textColorHint="#a6adc8"
+            android:textSize="13sp"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:imeOptions="actionGo"
+            android:inputType="textUri" />
+
+        <Spinner
+            android:id="@+id/vpnSpinner"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:background="#252536"
+            android:paddingHorizontal="6dp" />
+    </LinearLayout>
+
+    <!-- Navigation & Feature Toolbar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#181825"
+        android:paddingHorizontal="6dp"
+        android:paddingBottom="6dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:text="←"
+            android:textColor="#cdd6f4"
+            android:backgroundTint="#252536"
+            android:padding="0dp"
+            android:layout_marginEnd="3dp" />
+
+        <Button
+            android:id="@+id/btnFwd"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:text="→"
+            android:textColor="#cdd6f4"
+            android:backgroundTint="#252536"
+            android:padding="0dp"
+            android:layout_marginEnd="3dp" />
+
+        <Button
+            android:id="@+id/btnReload"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:text="↻"
+            android:textColor="#cdd6f4"
+            android:backgroundTint="#252536"
+            android:padding="0dp"
+            android:layout_marginEnd="3dp" />
+
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1.2"
+            android:text="Home"
+            android:textSize="11sp"
+            android:textColor="#cdd6f4"
+            android:backgroundTint="#252536"
+            android:padding="0dp"
+            android:layout_marginEnd="3dp" />
+
+        <Button
+            android:id="@+id/btnNewTab"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1.3"
+            android:text="+ Tab"
+            android:textSize="11sp"
+            android:textColor="#cdd6f4"
+            android:backgroundTint="#252536"
+            android:padding="0dp"
+            android:layout_marginEnd="3dp" />
+
+        <Button
+            android:id="@+id/btnIncognito"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1.6"
+            android:text="Incognito"
+            android:textSize="11sp"
+            android:textColor="#f5c2e7"
+            android:backgroundTint="#2b1e38"
+            android:padding="0dp"
+            android:layout_marginEnd="3dp" />
+
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1.4"
+            android:text="History"
+            android:textSize="11sp"
+            android:textColor="#a6e3a1"
+            android:backgroundTint="#252536"
+            android:padding="0dp" />
+    </LinearLayout>
+
+    <!-- Active Tabs Bar -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#11111b"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/tabStrip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="3dp" />
+    </HorizontalScrollView>
+
+    <!-- WebView Container -->
+    <FrameLayout
+        android:id="@+id/webContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
